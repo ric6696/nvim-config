@@ -1,0 +1,5 @@
+lazy-lock.json
+*.log
+.DS_Store
+pack/github/start/*
+
